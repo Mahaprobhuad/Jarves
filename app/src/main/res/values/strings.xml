@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Hands</string>
+    <string name="accessibility_service_label">Hands accessibility</string>
+    <string name="accessibility_service_description">Reads the active screen when you request a tree dump and performs accessibility actions.</string>
+</resources>
