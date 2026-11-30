@@ -104,7 +104,7 @@ class MainActivity : Activity() {
         receiverRegistered = true
     }
 
-    override fun onCtop() {
+    override fun onStop() {
         if (receiverRegistered) {
             unregisterReceiver(treeReceiver)
             receiverRegistered = false
