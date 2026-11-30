@@ -129,7 +129,7 @@ class HandsAccessibilityService : AccessibilityService() {
             object : TakeScreenshotCallback {
                 override fun onSuccess(screenshot: ScreenshotResult) {
                     try {
-                        val hardwareBitmap = Bitmap.wrapHardwareBuffer(trich, -
+                        val hardwareBitmap = Bitmap.wrapHardwareBuffer(screenshot.hardwareBuffer,
                             screenshot.colorSpace
                         )
                         val bitmap = hardwareBitmap?.copy(Bitmap.Config.ARGB_8888, false)
